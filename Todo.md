@@ -5,8 +5,9 @@ Bekannte aquieren (interessante Berufe)
 
 
 
-# Contact S. Kasberger wegen Rest API (Facebook / Mail)
-_Done.  Läuft wieder._
+# Contact S. Kasberger wegen Rest API
+_Done.  Läuft erstmal wieder._
+ToDo: Perspektivisch eigener Server.
 
 # Fix Android App Errors (Adrian)
 **content:// statt file:// (myreader) API 27**
@@ -70,3 +71,5 @@ read storage permission überflüssig
 _Done._
 
 **Counter ungenau**
+
+**CSVWriter/Reader Deprecated**
