@@ -1,4 +1,4 @@
-# Profile 
+# Profile
 Bekannte aquieren (interessante Berufe) 
 Über Projekt aufklären
 "Daten spenden"
@@ -6,6 +6,7 @@ Bekannte aquieren (interessante Berufe)
 
 
 # Contact S. Kasberger wegen Rest API (Facebook / Mail)
+_Done.  Läuft wieder._
 
 # Fix Android App Errors (Adrian)
 **content:// statt file:// (myreader) API 27**
@@ -66,5 +67,6 @@ E/AndroidRuntime: FATAL EXCEPTION: main
 
 **write storage permission **-> getExternalFilesDir(String) and getExternalCacheDir(). 
 read storage permission überflüssig
+_Done._
 
 **Counter ungenau**
